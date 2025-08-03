@@ -1,8 +1,8 @@
 {
-  "name": "langgraph-agent-supervisor-demo",
+  "name": "langgraph-agent-supervisor-guide",
   "version": "1.0.0",
   "type": "module",
-  "description": "A demonstration of LangGraph Agent Supervisor pattern using OpenAI and Tavily search",
+  "description": "A comprehensive guide for implementing LangGraph Agent Supervisor patterns with multi-agent orchestration",
   "main": "src/index.js",
   "scripts": {
     "start": "node src/index.js",
@@ -20,12 +20,14 @@
     "tutorial:all": "npm run tutorial:step1 && npm run tutorial:step2 && npm run tutorial:step3 && npm run tutorial:step4 && npm run tutorial:step5 && npm run tutorial:step6"
   },
   "keywords": [
+    "javascript",
     "langgraph",
-    "agent",
-    "supervisor",
-    "openai",
-    "tavily",
-    "javascript"
+    "agent-supervisor",
+    "multi-agent",
+    "llm",
+    "orchestration",
+    "guide",
+    "implementation"
   ],
   "author": "Alexi Wisteria",
   "license": "MIT",

@@ -1,5 +1,5 @@
-// Step 1: Define State
-// This example shows how to define the state for a LangGraph workflow
+// State Definition Reference
+// This example shows the state definition pattern for LangGraph workflows
 
 import { END, Annotation } from "@langchain/langgraph";
 import { BaseMessage } from "@langchain/core/messages";
@@ -18,7 +18,7 @@ const AgentState = Annotation.Root({
   }),
 });
 
-console.log("✅ Step 1: State defined successfully");
+console.log("✅ State definition pattern implemented");
 console.log("State includes:");
 console.log("- messages: Array of conversation messages");
 console.log("- next: Tracks which agent should act next");

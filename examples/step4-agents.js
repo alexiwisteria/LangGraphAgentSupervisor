@@ -1,5 +1,5 @@
-// Step 4: Create Worker Agents
-// This example shows how to create React agents with tools
+// Agent Creation Reference
+// This example shows agent creation patterns using createReactAgent
 
 import { createReactAgent } from "@langchain/langgraph/prebuilt";
 import { SystemMessage, HumanMessage } from "@langchain/core/messages";
@@ -45,7 +45,7 @@ const chartGenNode = async (state, config) => {
   };
 };
 
-console.log("✅ Step 4: Worker Agents created successfully");
+console.log("✅ Agent creation patterns implemented");
 console.log("Agents include:");
 console.log("- researcherAgent: Web research with Tavily");
 console.log("- chartGenAgent: Chart generation with D3.js");

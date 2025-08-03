@@ -1,5 +1,5 @@
-// Step 2: Create Tools
-// This example shows how to create tools for specialized agents
+// Tool Integration Reference
+// This example shows tool creation patterns for specialized agents
 
 import { TavilySearch } from "@langchain/tavily";
 import { DynamicStructuredTool } from "@langchain/core/tools";
@@ -96,7 +96,7 @@ const chartTool = new DynamicStructuredTool({
   },
 });
 
-console.log("✅ Step 2: Tools created successfully");
+console.log("✅ Tool integration patterns implemented");
 console.log("Tools include:");
 console.log("- tavilyTool: Web search for research");
 console.log("- chartTool: Bar chart generation with D3.js");

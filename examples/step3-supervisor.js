@@ -1,5 +1,5 @@
-// Step 3: Create Agent Supervisor
-// This example shows how to create an agent supervisor that routes tasks
+// Supervisor Logic Reference
+// This example shows supervisor creation patterns for agent orchestration
 
 import { END } from "@langchain/langgraph";
 import { ChatOpenAI } from "@langchain/openai";
@@ -55,7 +55,7 @@ const supervisorChain = formattedPrompt
   // select the first one
   .pipe((x) => (x.tool_calls[0].args));
 
-console.log("✅ Step 3: Agent Supervisor created successfully");
+console.log("✅ Supervisor logic patterns implemented");
 console.log("Supervisor features:");
 console.log("- Routes tasks between agents");
 console.log("- Uses LLM to make intelligent decisions");

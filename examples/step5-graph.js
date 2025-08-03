@@ -1,5 +1,5 @@
-// Step 5: Construct the Graph
-// This example shows how to build the graph by adding nodes and defining edges
+// Graph Construction Reference
+// This example shows graph construction patterns for multi-agent workflows
 
 import { START, StateGraph } from "@langchain/langgraph";
 import { AgentState } from "./step1-state.js";
@@ -30,7 +30,7 @@ workflow.addEdge(START, "supervisor");
 
 const graph = workflow.compile();
 
-console.log("✅ Step 5: Graph constructed successfully");
+console.log("✅ Graph construction patterns implemented");
 console.log("Graph features:");
 console.log("- 3 nodes: researcher, chart_generator, supervisor");
 console.log("- Conditional routing based on supervisor decisions");

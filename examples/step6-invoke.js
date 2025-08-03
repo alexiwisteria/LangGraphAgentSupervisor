@@ -1,5 +1,5 @@
-// Step 6: Invoke the Team
-// This example shows how to invoke the graph and see the agents work together
+// Workflow Invocation Reference
+// This example shows how to invoke the complete multi-agent workflow
 
 import { HumanMessage } from "@langchain/core/messages";
 import { graph } from "./step5-graph.js";
@@ -9,7 +9,7 @@ async function runExample() {
   // Setup environment
   setupEnvironment();
   
-  console.log("🚀 Step 6: Invoking the Agent Team");
+  console.log("🚀 Multi-Agent Workflow Invocation");
   console.log("=".repeat(50));
   
   // Example 1: Research and chart generation
@@ -59,7 +59,7 @@ async function runExample() {
   }
   
   console.log();
-  console.log("✅ Step 6: Team invocation completed successfully");
+  console.log("✅ Multi-agent workflow invocation completed");
   console.log("The agents worked together to:");
   console.log("1. Research information using web search");
   console.log("2. Generate visualizations using charts");

@@ -1,0 +1,46 @@
+{
+  "name": "langgraph-agent-supervisor-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A demonstration of LangGraph Agent Supervisor pattern using OpenAI and Tavily search",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js",
+    "langgraph": "node src/examples/langGraphExample.js",
+    "test": "node src/examples/simpleTest.js",
+    "example:basic": "node src/examples/simpleTest.js",
+    "example:langgraph": "node src/examples/langGraphExample.js",
+    "tutorial:step1": "node examples/step1-state.js",
+    "tutorial:step2": "node examples/step2-tools.js",
+    "tutorial:step3": "node examples/step3-supervisor.js",
+    "tutorial:step4": "node examples/step4-agents.js",
+    "tutorial:step5": "node examples/step5-graph.js",
+    "tutorial:step6": "node examples/step6-invoke.js",
+    "tutorial:all": "npm run tutorial:step1 && npm run tutorial:step2 && npm run tutorial:step3 && npm run tutorial:step4 && npm run tutorial:step5 && npm run tutorial:step6"
+  },
+  "keywords": [
+    "langgraph",
+    "agent",
+    "supervisor",
+    "openai",
+    "tavily",
+    "javascript"
+  ],
+  "author": "Alexi Wisteria",
+  "license": "MIT",
+  "dependencies": {
+    "@langchain/core": "^0.3.66",
+    "@langchain/langgraph": "^0.4.0",
+    "@langchain/openai": "^0.6.3",
+    "@langchain/tavily": "^0.1.4",
+    "canvas": "^3.1.2",
+    "d3": "^7.9.0",
+    "dotenv": "^16.6.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/node": "^20.19.9"
+  }
+}
